@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "dcc9716f-1da7-4688-99d4-408d70569055",
+		"name": "User Validation API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "49273682",
+		"_collection_link": "https://taif-a1422-2393097.postman.co/workspace/taifalrashidi's-Workspace~b798eb81-a865-413d-8a07-8538f01b1a52/collection/49273682-dcc9716f-1da7-4688-99d4-408d70569055?action=share&source=collection_link&creator=49273682"
+	},
+	"item": [
+		{
+			"name": "Get All Users",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}

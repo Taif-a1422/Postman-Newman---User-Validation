@@ -1,0 +1,76 @@
+npm error }
+npm error
+npm error The operation was rejected by your operating system.
+npm error It is likely you do not have the permissions to access this file as the current user
+npm error
+npm error If you believe this might be a permissions issue, please double-check the
+npm error permissions of the file and its containing directories, or try running
+npm error the command again as root/Administrator.
+npm error A complete log of this run can be found in: /Users/rawanalkhiari/.npm/_logs/2025-10-17T14_19_20_415Z-debug-0.log
+rawanalkhiari@rawans-MBP Desktop % newman run "/Users/rawanalkhiari/Desktop/untitled folder 2/UserAPI Environment..postman_environment.json" -e "/Users/rawanalkhiari/Desktop/untitled folder 2/User Validation API.postman_collection.json"
+error: collection could not be loaded
+  unable to read data from file "/Users/rawanalkhiari/Desktop/untitled folder 2/UserAPI Environment..postman_environment.json"
+  ENOENT: no such file or directory, open '/Users/rawanalkhiari/Desktop/untitled folder 2/UserAPI Environment..postman_environment.json'
+
+rawanalkhiari@rawans-MBP Desktop % clear
+
+rawanalkhiari@rawans-MBP Desktop % newman run "/Users/rawanalkhiari/Desktop/untitled folder 2/User Validation API.postman_collection.json"
+newman
+
+User Validation API
+
+→ Get All Users
+  GET  [errored]
+     runtime:extensions~request: request url is empty
+
+┌─────────────────────────┬──────────┬──────────┐
+│                         │ executed │   failed │
+├─────────────────────────┼──────────┼──────────┤
+│              iterations │        1 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│                requests │        1 │        1 │
+├─────────────────────────┼──────────┼──────────┤
+│            test-scripts │        0 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│      prerequest-scripts │        0 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│              assertions │        0 │        0 │
+├─────────────────────────┴──────────┴──────────┤
+│ total run duration: 13ms                      │
+├───────────────────────────────────────────────┤
+│ total data received: 0B (approx)              │
+└───────────────────────────────────────────────┘
+
+  #  failure        detail                                                  
+                                                                            
+ 1.  Error          runtime:extensions~request: request url is empty        
+                    at request                                              
+                    inside ""                                               
+rawanalkhiari@rawans-MBP Desktop % newman run "/Users/rawanalkhiari/Desktop/UserAPI\ Environment..postman_environment.json "
+error: collection could not be loaded
+  unable to read data from file "/Users/rawanalkhiari/Desktop/UserAPI\ Environment..postman_environment.json "
+  ENOENT: no such file or directory, open '/Users/rawanalkhiari/Desktop/UserAPI\ Environment..postman_environment.json '
+
+rawanalkhiari@rawans-MBP Desktop % newman run "/Users/rawanalkhiari/Desktop/untitled folder 2/UserAPI Environment..postman_environment.json"
+newman
+
+UserAPI Environment.
+
+┌─────────────────────────┬──────────┬──────────┐
+│                         │ executed │   failed │
+├─────────────────────────┼──────────┼──────────┤
+│              iterations │        0 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│                requests │        0 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│            test-scripts │        0 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│      prerequest-scripts │        0 │        0 │
+├─────────────────────────┼──────────┼──────────┤
+│              assertions │        0 │        0 │
+├─────────────────────────┴──────────┴──────────┤
+│ total run duration: 2ms                       │
+├───────────────────────────────────────────────┤
+│ total data received: 0B (approx)              │
+└───────────────────────────────────────────────┘
+rawanalkhiari@rawans-MBP Desktop % 
